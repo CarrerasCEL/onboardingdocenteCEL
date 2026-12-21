@@ -894,6 +894,30 @@ html.cel-subrayar .cel .cel-barra__accion{text-decoration:none!important;}
   .cel-tapa__video{display:none!important;}
 }
 
+/* --- Video de bienvenida embebido en la tapa --- */
+.cel-tapa__videobloque{max-width:46rem;}
+.cel-tapa__videobloque .cel-tapa__duracion{margin:0;}
+.cel-video-marco{
+  position:relative;width:100%;padding-top:56.25%;height:0;
+  margin:.9rem 0 0;border-radius:12px;overflow:hidden;background:#000;
+  box-shadow:0 18px 50px -20px rgba(0,0,0,.8);
+}
+@supports (aspect-ratio:16/9){
+  .cel-video-marco{padding-top:0;height:auto;aspect-ratio:16/9;}
+}
+.cel-video-marco iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;display:block;}
+.cel-video-banner__respaldo{
+  margin:.65rem 0 0;font-size:.82rem;color:rgba(255,255,255,.75);max-width:none;
+}
+.cel .cel-video-banner__respaldo a{color:#FFB68A;text-decoration:underline;font-weight:700;}
+html.cel-contraste .cel-video-banner__respaldo{color:#fff!important;}
+@media print{
+  .cel-video-marco{display:none!important;}
+  .cel-video-banner__respaldo{color:#000!important;}
+  .cel .cel-video-banner__respaldo a{color:#000!important;}
+  .cel-tapa__duracion{color:#000!important;}
+}
+
 </style>
 </head>
 <body class="cel">
@@ -919,8 +943,17 @@ html.cel-subrayar .cel .cel-barra__accion{text-decoration:none!important;}
     <p class="cel-tapa__rotulo">UTN.BA · SIED · Onboarding Docente</p>
     <h1>Educar en <em>la distancia</em></h1>
     <p class="cel-tapa__bajada">Curso activo para docentes UTN-SIED. Un espacio para <strong>diseñar, organizar y gestionar</strong> tu aula virtual en Moodle, con pautas institucionales, criterios pedagógicos y tutoriales. Podés recorrerlo entero o entrar al módulo que resuelva lo que necesitás.</p>
-    <a class="cel-tapa__video" href="#"><span class="cel-tapa__play" aria-hidden="true"></span>Ver el video de bienvenida</a>
-    <p class="cel-tapa__duracion">Un recorrido breve por el espacio: qué vas a encontrar y cómo está organizado.</p>
+    <div class="cel-tapa__videobloque">
+      <p class="cel-tapa__duracion">Video de bienvenida. Un recorrido breve por el espacio: qué vas a encontrar y cómo está organizado.</p>
+      <div class="cel-video-marco">
+        <iframe src="https://www.youtube-nocookie.com/embed/gIYegktv8IU?rel=0"
+                title="Video: bienvenida a Educar en la distancia" loading="lazy" allowfullscreen
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
+      </div>
+      <p class="cel-video-banner__respaldo">Si el video no se ve, abrilo en
+        <a href="https://www.youtube.com/watch?v=gIYegktv8IU" target="_blank" rel="noopener">YouTube</a>.</p>
+    </div>
   </div>
 </header>
 
@@ -930,60 +963,60 @@ html.cel-subrayar .cel .cel-barra__accion{text-decoration:none!important;}
     <p class="cel-cuerpo__bajada">Cada uno responde a una pregunta concreta de la práctica docente. Entrá por donde necesites.</p>
 
     <div class="cel-modulos">
-      <a class="cel-modulo" href="#" data-modulo="1">
+      <a class="cel-modulo" href="OBD_M1_unidad.html" data-modulo="1">
         <span class="cel-modulo__chip" aria-hidden="true">1</span>
         <h3 class="cel-modulo__titulo">Educación a Distancia</h3>
         <p class="cel-modulo__bajada">Qué caracteriza a esta modalidad.</p>
-        <p class="cel-modulo__tiempo">25 minutos</p>
+        <p class="cel-modulo__tiempo">15 minutos</p>
       </a>
 
-      <a class="cel-modulo" href="#" data-modulo="2">
+      <a class="cel-modulo" href="OBD_M2_unidad.html" data-modulo="2">
         <span class="cel-modulo__chip" aria-hidden="true">2</span>
         <h3 class="cel-modulo__titulo">Diseño de la propuesta didáctica</h3>
         <p class="cel-modulo__bajada">Qué decido antes de configurar el aula.</p>
-        <p class="cel-modulo__tiempo cel-modulo__tiempo--falta">Tiempo a definir</p>
+        <p class="cel-modulo__tiempo">35 minutos</p>
       </a>
 
-      <a class="cel-modulo" href="#" data-modulo="3">
+      <a class="cel-modulo" href="OBD_M3_unidad.html" data-modulo="3">
         <span class="cel-modulo__chip" aria-hidden="true">3</span>
         <h3 class="cel-modulo__titulo">Moodle I: estructura y puesta en marcha</h3>
         <p class="cel-modulo__bajada">Cómo armo mi aula.</p>
-        <p class="cel-modulo__tiempo">60 minutos</p>
+        <p class="cel-modulo__tiempo">45 minutos</p>
       </a>
 
-      <a class="cel-modulo" href="#" data-modulo="4">
+      <a class="cel-modulo" href="OBD_M4_unidad.html" data-modulo="4">
         <span class="cel-modulo__chip" aria-hidden="true">4</span>
         <h3 class="cel-modulo__titulo">Moodle II: recursos y materiales</h3>
         <p class="cel-modulo__bajada">Con qué presento el contenido.</p>
-        <p class="cel-modulo__tiempo">55 minutos</p>
+        <p class="cel-modulo__tiempo">45 minutos</p>
       </a>
 
-      <a class="cel-modulo" href="#" data-modulo="5">
+      <a class="cel-modulo" href="OBD_M5_unidad.html" data-modulo="5">
         <span class="cel-modulo__chip" aria-hidden="true">5</span>
         <h3 class="cel-modulo__titulo">Moodle III: actividades e interacción</h3>
         <p class="cel-modulo__bajada">Qué actividad uso según lo que quiero lograr.</p>
-        <p class="cel-modulo__tiempo">70 minutos</p>
+        <p class="cel-modulo__tiempo">45 minutos</p>
       </a>
 
-      <a class="cel-modulo" href="#" data-modulo="6">
+      <a class="cel-modulo" href="OBD_M6_unidad.html" data-modulo="6">
         <span class="cel-modulo__chip" aria-hidden="true">6</span>
         <h3 class="cel-modulo__titulo">Evaluación y calificaciones</h3>
         <p class="cel-modulo__bajada">Cómo evalúo y califico.</p>
-        <p class="cel-modulo__tiempo">80 minutos</p>
+        <p class="cel-modulo__tiempo">45 minutos</p>
       </a>
 
-      <a class="cel-modulo" href="#" data-modulo="7">
+      <a class="cel-modulo" href="OBD_M7_unidad.html" data-modulo="7">
         <span class="cel-modulo__chip" aria-hidden="true">7</span>
         <h3 class="cel-modulo__titulo">Seguimiento, tutoría y permanencia</h3>
         <p class="cel-modulo__bajada">Qué pasa en mi aula y qué hago.</p>
-        <p class="cel-modulo__tiempo">50 minutos</p>
+        <p class="cel-modulo__tiempo">45 minutos</p>
       </a>
 
-      <a class="cel-modulo" href="#" data-modulo="8">
+      <a class="cel-modulo" href="OBD_M8_unidad.html" data-modulo="8">
         <span class="cel-modulo__chip" aria-hidden="true">8</span>
         <h3 class="cel-modulo__titulo">Herramientas externas e IA</h3>
         <p class="cel-modulo__bajada">Con qué reglas uso estas herramientas.</p>
-        <p class="cel-modulo__tiempo cel-modulo__tiempo--falta">Tiempo a definir</p>
+        <p class="cel-modulo__tiempo">25 minutos</p>
       </a>
     </div>
 
@@ -1044,7 +1077,7 @@ html.cel-subrayar .cel .cel-barra__accion{text-decoration:none!important;}
      ancla mueva la pantalla. Al cargar la dirección real, esta guarda
      deja de actuar sola. */
   document.addEventListener('click', function(e){
-    var a = e.target.closest('a.cel-modulo, a.cel-tapa__video');
+    var a = e.target.closest('a.cel-modulo');
     if(!a) return;
     var destino = a.getAttribute('href') || '';
     if(destino === '' || destino === '#'){ e.preventDefault(); }
